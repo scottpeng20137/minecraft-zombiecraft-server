@@ -1,8 +1,9 @@
 # Minecraft ZombieCraft Server
 
-This project is for a private Minecraft server using Docker and itzg/minecraft-server.
+Private Minecraft server deployment using Docker and itzg/minecraft-server.
 
-The CurseForge API key will only be used to install the ZombieCraft: Zombie Apocalypse modpack on a private server for friends.
+The CurseForge API key will only be used by itzg/minecraft-server AUTO_CURSEFORGE to install CurseForge modpack files on a private server.
 
-No mods will be redistributed.
+No mods or mod files will be redistributed.
+Players will install the modpack through the official CurseForge app or CurseForge website.
 No monetization.
